@@ -80,7 +80,6 @@
     }
 
     &__amount {
-        //font-family: "Poppins";
         text-align: center;
         font-size: 0.875rem;
         font-weight: $fw-semi-bold;
@@ -88,7 +87,7 @@
 
         background-color: $color-background;
         border-radius: 6px;
-        border: 0px;
+        border: 0;
 
         width: 70px;
         height: 51px;
@@ -96,7 +95,7 @@
 
         &:active,
         &:focus {
-            border: 0px;
+            border: 0;
         }
 
         &::-webkit-inner-spin-button,

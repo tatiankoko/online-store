@@ -1,3 +1,5 @@
+@use "sass:math";
+
 @import 'vars';
 
 * {
@@ -63,7 +65,7 @@ b {
         @extend %h1;
         text-align: left;
 
-        max-width: $width-site * 2 / 3; // 792px;
+        max-width: math.div($width-site * 2, 3);
     }
 
     &__subtitle {
@@ -94,8 +96,8 @@ b {
     align-items: center;
     flex-wrap: wrap;
 
-    padding-top: $gap / 2;
-    padding-bottom: $gap / 2;
+    padding-top: math.div($gap, 2);
+    padding-bottom: math.div($gap, 2);
 
     &__input {
         border: 1px solid $color-text;
@@ -137,21 +139,11 @@ b {
         display: none;
     }
 
-    &[open]>summary::after {
-        content: "";
-        display: none;
-    }
-
     &__summary {
         display: block;
         cursor: pointer;
 
         &::-webkit-details-marker {
-            display: none;
-        }
-
-        &::after {
-            content: "";
             display: none;
         }
     }
@@ -167,7 +159,7 @@ b {
     display: flex;
     flex-wrap: wrap;
     flex-direction: column;
-    gap: $gap / 2;
+    gap: math.div($gap, 2);
 
     &-pages {
         padding-top: 127px;

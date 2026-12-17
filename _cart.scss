@@ -1,3 +1,5 @@
+@use "sass:math";
+
 .top-cart {
     height: $height-top-pages;
     background-image: url(./img/top-cart.jpg);
@@ -51,7 +53,7 @@
     &__info {
         display: flex;
         flex-direction: column;
-        gap: $gap / 2;
+        gap: math.div($gap, 2);
 
         max-width: 276px;
     }
@@ -100,7 +102,7 @@
     }
 
     &__amount {
-        font-family: "Poppins";
+        font-family: "Poppins", sans-serif;
         text-align: center;
         font-size: 0.875rem;
         font-weight: $fw-semi-bold;
@@ -108,7 +110,7 @@
 
         background-color: $color-background;
         border-radius: 6px;
-        border: 0px;
+        border: 0;
 
         width: 70px;
         height: 51px;
@@ -116,7 +118,7 @@
 
         &:active,
         &:focus {
-            border: 0px;
+            border: 0;
         }
 
         &::-webkit-inner-spin-button,
@@ -194,17 +196,13 @@
         @extend %font-text-2;
         color: $color-title;
         text-align: left;
-        border: 0px;
+        border: 0;
         border-bottom: 1px solid $color-line;
         background-color: transparent;
 
-        ::placeholder {
+        &::placeholder {
             color: $color-title;
         }
-
-        // &_tel:invalid {
-        //     border-bottom: 1px solid red;
-        // }
     }
 
     &__order-box {
@@ -214,12 +212,6 @@
         align-items: center;
 
         margin-top: $gap * 2;
-    }
-
-    &__final {
-        display: flex;
-        align-items: center;
-        gap: 7px;
     }
 
     &__final-price {
@@ -246,7 +238,7 @@
             color: $color-text;
             text-decoration-line: none;
 
-            box-shadow: 0px 4px 67px -12px $color-title;
+            box-shadow: 0 4px 67px -12px $color-title;
         }
     }
 }

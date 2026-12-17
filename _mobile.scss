@@ -1,7 +1,9 @@
+@use "sass:math";
+
 @media (max-width: 767px) {
     .center {
-        padding-left: $gap / 2;
-        padding-right: $gap / 2;
+        padding-left: math.div($gap, 2);
+        padding-right: math.div($gap, 2);
     }
 
     .top {
@@ -75,7 +77,7 @@
 
         &__content {
             grid-template-columns: repeat(auto-fit, minmax(343px, 1fr));
-            gap: $gap / 2;
+            gap: math.div($gap, 2);
         }
 
         &__item {
@@ -195,11 +197,6 @@
     .footer {
         padding-top: 33px;
         padding-bottom: 33px;
-
-        &__content {
-            justify-content: center;
-            gap: 69px;
-        }
 
         &__info {
             gap: 100px;

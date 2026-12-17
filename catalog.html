@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 
 <head>
     <meta charset="UTF-8">
@@ -20,7 +20,6 @@
             <input class="header__input" type="text" placeholder="Поиск">
             <nav class="nav">
                 <a class="nav__link" href="catalog.html">Каталог</a>
-                <!-- <a class="nav__link" href="cart.html">Корзина</a> -->
 
                 <div class="nav-button-wrapper">
                     <details class="nav__link">
@@ -30,7 +29,7 @@
                             <div class="cart-preview__content-wrapper">
                                 <div class="cart-preview__item cart-preview__item_top">
                                     <div class="cart-preview__left">
-                                        <img class="cart-preview__image" src="./img/cart-1.jpg" alt="cart image" loading="lazy">
+                                        <img class="cart-preview__image" src="./img/cart-1.jpg" alt="стол MENU" loading="lazy">
 
                                         <div class="cart-preview__info">
                                             <h3 class="cart-preview__title">Стол MENU</h3>
@@ -46,7 +45,7 @@
 
                                 <div class="cart-preview__item">
                                     <div class="cart-preview__left">
-                                        <img class="cart-preview__image" src="./img/cart-2.jpg" alt="cart image" loading="lazy">
+                                        <img class="cart-preview__image" src="./img/cart-2.jpg" alt="диван NASTAN" loading="lazy">
 
                                         <div class="cart-preview__info">
                                             <h3 class="cart-preview__title">Диван NASTAN</h3>
@@ -61,7 +60,7 @@
                                 </div>
 
                                 <div class="cart-preview__final">
-                                    <p class="cart-preview__final-price">Итого: <b>128 000 руб.</b></p>
+                                    <p class="cart-preview__final-price">Итого: <b>114 000 руб.</b></p>
                                     <a class="cart-preview__place-order button" href="./cart.html">Оформить заказ</a>
                                 </div>
                             </div>
@@ -161,13 +160,14 @@
                                     <legend class="filter-form__legend">Цена</legend>
 
                                     <div class="range">
-                                        <label for="price-range" class="range__label">от 0 руб. до 100000 руб.</label>
+                                        <label for="price-range" class="range__label">от 1 руб. до 100000 руб.</label>
 
                                         <div class="range__slider">
                                             <input type="range" class="range__input range__input_min" id="price-range"
-                                                min="1" max="100000" name="range-thumb" value="1">
-                                            <input type="range" class="range__input range__input_max" min="1"
-                                                max="100000" name="range-thumb" value="100000">
+                                                min="1" max="100000" name="price-min" value="1">
+                                            <input type="range" class="range__input range__input_max"
+                                                id="price-range-max" min="1" max="100000" name="price-max"
+                                                value="100000">
                                         </div>
                                     </div>
                                 </fieldset>
@@ -177,84 +177,84 @@
 
                                     <div class="color-options">
                                         <div class="checkbox color-options__checkbox">
-                                            <input type="checkbox" class="checkbox__input" id="color-white">
+                                            <input type="checkbox" class="checkbox__input" name="color" id="color-white">
                                             <label for="color-white"
                                                 class="checkbox__label checkbox__label_white"></label>
                                         </div>
 
                                         <div class="checkbox color-options__checkbox">
-                                            <input type="checkbox" class="checkbox__input" id="color-black">
+                                            <input type="checkbox" class="checkbox__input" name="color" id="color-black">
                                             <label for="color-black"
                                                 class="checkbox__label checkbox__label_black"></label>
                                         </div>
 
                                         <div class="checkbox color-options__checkbox">
-                                            <input type="checkbox" class="checkbox__input" id="color-grey">
+                                            <input type="checkbox" class="checkbox__input" name="color" id="color-grey">
                                             <label for="color-grey"
                                                 class="checkbox__label checkbox__label_grey"></label>
                                         </div>
 
                                         <div class="checkbox color-options__checkbox">
-                                            <input type="checkbox" class="checkbox__input" id="color-red">
+                                            <input type="checkbox" class="checkbox__input" name="color" id="color-red">
                                             <label for="color-red" class="checkbox__label checkbox__label_red"></label>
                                         </div>
 
                                         <div class="checkbox color-options__checkbox">
-                                            <input type="checkbox" class="checkbox__input" id="color-orange">
+                                            <input type="checkbox" class="checkbox__input" name="color" id="color-orange">
                                             <label for="color-orange"
                                                 class="checkbox__label checkbox__label_orange"></label>
                                         </div>
 
                                         <div class="checkbox color-options__checkbox">
-                                            <input type="checkbox" class="checkbox__input" id="color-yellow">
+                                            <input type="checkbox" class="checkbox__input" name="color" id="color-yellow">
                                             <label for="color-yellow"
                                                 class="checkbox__label checkbox__label_yellow"></label>
                                         </div>
 
                                         <div class="checkbox color-options__checkbox">
-                                            <input type="checkbox" class="checkbox__input" id="color-green">
+                                            <input type="checkbox" class="checkbox__input" name="color" id="color-green">
                                             <label for="color-green"
                                                 class="checkbox__label checkbox__label_green"></label>
                                         </div>
 
                                         <div class="checkbox color-options__checkbox">
-                                            <input type="checkbox" class="checkbox__input" id="color-teal">
+                                            <input type="checkbox" class="checkbox__input" name="color" id="color-teal">
                                             <label for="color-teal"
                                                 class="checkbox__label checkbox__label_teal"></label>
                                         </div>
 
                                         <div class="checkbox color-options__checkbox">
-                                            <input type="checkbox" class="checkbox__input" id="color-lightblue">
+                                            <input type="checkbox" class="checkbox__input" name="color" id="color-lightblue">
                                             <label for="color-lightblue"
                                                 class="checkbox__label checkbox__label_lightblue"></label>
                                         </div>
 
                                         <div class="checkbox color-options__checkbox">
-                                            <input type="checkbox" class="checkbox__input" id="color-blue">
+                                            <input type="checkbox" class="checkbox__input" name="color" id="color-blue">
                                             <label for="color-blue"
                                                 class="checkbox__label checkbox__label_blue"></label>
                                         </div>
 
                                         <div class="checkbox color-options__checkbox">
-                                            <input type="checkbox" class="checkbox__input" id="color-purple">
+                                            <input type="checkbox" class="checkbox__input" name="color" id="color-purple">
                                             <label for="color-purple"
                                                 class="checkbox__label checkbox__label_purple"></label>
                                         </div>
 
                                         <div class="checkbox color-options__checkbox">
-                                            <input type="checkbox" class="checkbox__input" id="color-violet">
+                                            <input type="checkbox" class="checkbox__input" name="color" id="color-violet">
                                             <label for="color-violet"
                                                 class="checkbox__label checkbox__label_violet"></label>
                                         </div>
 
                                         <div class="checkbox color-options__checkbox">
-                                            <input type="checkbox" class="checkbox__input" id="color-lavender">
+                                            <input type="checkbox" class="checkbox__input" name="color" id="color-lavender">
                                             <label for="color-lavender"
                                                 class="checkbox__label checkbox__label_lavender"></label>
                                         </div>
 
                                         <div class="checkbox color-options__checkbox">
-                                            <input type="checkbox" class="checkbox__input" id="color-pink">
+                                            <input type="checkbox" class="checkbox__input" name="color" id="color-pink">
                                             <label for="color-pink"
                                                 class="checkbox__label checkbox__label_pink"></label>
                                         </div>
